@@ -17,8 +17,8 @@ const SKILL_GROUPS: SkillGroup[] = [
   },
   {
     title: 'Mobile',
-    tools: ['React Native', 'Expo', 'Zustand', 'NativeWind'],
-    usedIn: 'LifePath, TrY',
+    tools: ['React Native', 'Expo', 'Capacitor', 'Zustand', 'NativeWind'],
+    usedIn: 'LifePath for Android, the first LifePath, TrY',
   },
   {
     title: 'Backend and data',
@@ -56,10 +56,11 @@ const experiences: Experience[] = [
       'Frontend Hub: a reference library of interface examples that run in the browser (frontendhub.site)',
       "IlmulHaq: a Telegram bot that answers questions about Islam with verified Qur'an and Hadith quotes, in five languages",
       'LifePath for Telegram: a Telegram Mini App for goals, habits and prayer times, with a 3D companion, a Cloudflare Workers server, bot reminders and Telegram Stars payments',
-      'LifePath and TrY: mobile apps built with React Native and Expo',
+      'LifePath for Android and the web: the same app packaged with Capacitor, signing in through the bot and syncing with the Mini App',
+      'TrY and the first LifePath: mobile apps built with React Native and Expo',
       'Korean Vocabulary App and a Python study tracker, built for my own learning',
     ],
-    technologies: ['React', 'React Native', 'TypeScript', 'Python', 'Vite', 'Cloudflare Workers'],
+    technologies: ['React', 'React Native', 'Capacitor', 'TypeScript', 'Python', 'Vite', 'Cloudflare Workers'],
   },
   {
     id: 'tutor',

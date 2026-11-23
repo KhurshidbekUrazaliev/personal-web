@@ -46,6 +46,8 @@ export const LINKS = {
   aiHaeba: 'https://aihaeba.com',
   ilmulHaqBot: 'https://t.me/islam_q_a_bot',
   lifePathBot: 'https://t.me/LifePathAppBot',
+  /** LifePath's website, where the Android app can be downloaded. */
+  lifePathWeb: 'https://lifepath.khurshidbekdev.workers.dev',
 } as const;
 
 /** A `mailto:` address that reaches both inboxes. */

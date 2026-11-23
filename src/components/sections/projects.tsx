@@ -93,13 +93,15 @@ const PROJECTS: Project[] = [
   },
   {
     id: 'lifepath',
-    title: 'LifePath',
+    title: 'LifePath for Android and the web',
     description:
-      'A mobile app for tracking everything you are working on, in folders, with XP, streaks and proof for each log. It works offline and syncs after Google sign-in, and an AI planner turns a goal and a deadline into calendar sessions.',
-    technologies: ['React Native', 'Expo', 'TypeScript', 'Supabase', 'Zustand'],
+      'The same LifePath, now outside Telegram too: an Android app you can download and install, and a website that opens in any browser. You sign in through the Telegram bot and your goals, habits and progress stay in sync with the Mini App, while your journal stays on your phone. Reminders and prayer times arrive as phone notifications, and a hadith and an ayah greet you each day.',
+    technologies: ['React', 'TypeScript', 'Capacitor', 'Android', 'Cloudflare Workers', 'Cloudflare D1'],
     category: 'mobile',
-    status: 'In progress',
-    githubUrl: `${LINKS.github}/lifepath`,
+    status: 'Live',
+    liveUrl: LINKS.lifePathWeb,
+    liveLabel: 'Website and Android app',
+    githubUrl: `${LINKS.github}/lifepath-miniapp`,
   },
   {
     id: 'try',
